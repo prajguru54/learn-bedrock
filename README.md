@@ -24,6 +24,28 @@ Additional directories:
 - [AIP-C01 Exam Guide](./aip_01_exam_guide.md) provides the certification domain and task reference.
 - [Developer Background](./my_background.md) describes the learning approach and prior experience.
 
+## Study Plans
+
+Planning is complete for all five AIP-C01 domains. Each domain has three project plans and a capstone plan in [`.claude/plans/`](./.claude/plans/). The plans are markdown only and describe the milestones, decisions, and checklists for each project. Build status shows how much code exists.
+
+Domain 5 has only two project workshops in its study guide. Its third plan is an extra lab for the gaps the guide leaves out.
+
+| Domain | Project 1 | Project 2 | Project 3 | Capstone |
+|---|---|---|---|---|
+| 1. Foundation Model Integration, Data Management, and Compliance | [genai-model-gateway](./.claude/plans/domain1-project1-genai-model-gateway.md) | [doc-knowledge-platform](./.claude/plans/domain1-project2-doc-knowledge-platform.md) | [prompt-governance-service](./.claude/plans/domain1-project3-prompt-governance-service.md) | [governed-knowledge-assistant](./.claude/plans/domain1-capstone-governed-knowledge-assistant.md) |
+| 2. Implementation and Integration | [support-triage-agent](./.claude/plans/domain2-project1-support-triage-agent.md) | [genai-api-gateway-service](./.claude/plans/domain2-project2-streaming-routed-api.md) | [claims-intake-integration](./.claude/plans/domain2-project3-claims-intake-integration.md) | [governed-support-assistant](./.claude/plans/domain2-capstone-governed-support-assistant.md) |
+| 3. AI Safety, Security, and Governance | [genai-safety-gateway](./.claude/plans/domain3-project1-safety-gateway.md) | [private-pii-rag](./.claude/plans/domain3-project2-private-pii-knowledge-assistant.md) | [governed-assistant](./.claude/plans/domain3-project3-auditable-governed-assistant.md) | [governed-knowledge-assistant](./.claude/plans/domain3-capstone-governed-knowledge-assistant.md) |
+| 4. Operational Efficiency and Optimization | [cost-aware-gateway](./.claude/plans/domain4-project1-cost-aware-gateway.md) | [streaming-rag-service](./.claude/plans/domain4-project2-streaming-rag-service.md) | [genai-observability](./.claude/plans/domain4-project3-genai-observability.md) | [tuned-observed-service](./.claude/plans/domain4-capstone-tuned-observed-service.md) |
+| 5. Testing, Validation, and Troubleshooting | [genai-eval-harness](./.claude/plans/domain5-project1-eval-release-gate-harness.md) | [genai-troubleshooting-toolkit](./.claude/plans/domain5-project2-troubleshooting-toolkit.md) | [genai-evaluation-gaps-lab](./.claude/plans/domain5-project3-evaluation-gaps-lab.md) | [genai-quality-loop](./.claude/plans/domain5-capstone-quality-loop.md) |
+
+**Build status**
+
+- Built: Domain 1 Project 1 (`genai-model-gateway`), through its container and infrastructure milestone.
+- Partly built: Domain 1 Project 2 (`doc-knowledge-platform`), with the corpus, golden set, design note, and scripts in place but no pipeline code yet.
+- Not started: every other project and every capstone.
+
+The plans flag API fields, IAM actions, Region availability, and quotas they could not confirm as "unverified". Check those against current AWS documentation before building.
+
 ## Recommended Learning Path
 
 1. Review the **AIP-C01 exam guide** and the topic-specific material in [`docs/`](./docs/).
