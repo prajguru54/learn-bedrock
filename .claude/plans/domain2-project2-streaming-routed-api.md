@@ -3,7 +3,7 @@
 **Status:** Draft. No code or AWS resources created. Awaiting approval to start M1.  
 **Study guide source:** `docs/domain/aip-c01-domain2-study-guide.html` → "Project 2: A streaming, resilient, routed GenAI API"  
 **Build after:** Chapters 2 to 4 (Tasks 2.2, 2.3 gateway ideas, 2.4)  
-**Format reference:** `.claude/plans/project1-genai-model-gateway.md`, `.claude/plans/project2-doc-knowledge-platform.md`  
+**Format reference:** `.claude/plans/domain1-project1-genai-model-gateway.md`, `.claude/plans/domain1-project2-doc-knowledge-platform.md`  
 **Effort (study guide):** 2–3 weeks. M1–M3 give a local streaming app. Every later milestone is an increment. This is the largest Domain 2 project.
 
 ---

@@ -3,7 +3,7 @@
 **Status:** Draft. No code or AWS resources created. Awaiting approval to start M1.  
 **Study guide source:** `docs/domain/aip-c01-domain2-study-guide.html` → "Project 1: A governed support-triage agent"  
 **Build after:** Chapter 1 (Task 2.1)  
-**Format reference:** `.claude/plans/project1-genai-model-gateway.md`, `.claude/plans/project2-doc-knowledge-platform.md`  
+**Format reference:** `.claude/plans/domain1-project1-genai-model-gateway.md`, `.claude/plans/domain1-project2-doc-knowledge-platform.md`  
 **Effort (study guide):** ~1 week part-time. M1–M3 give a working local agent. Everything after is an increment.
 
 ---

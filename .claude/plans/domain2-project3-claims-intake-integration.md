@@ -3,7 +3,7 @@
 **Status:** Draft. No code or AWS resources created. Awaiting approval to start M1.  
 **Study guide source:** `docs/domain/aip-c01-domain2-study-guide.html` → "Project 3: Enterprise claims intake with events, a tested pipeline and a shared gateway"  
 **Build after:** Chapter 5 (Tasks 2.3 and 2.5). Do it last; it reuses the gateway idea from Chapter 3 and the logging from Chapter 5.  
-**Format reference:** `.claude/plans/project1-genai-model-gateway.md`, `.claude/plans/project2-doc-knowledge-platform.md`  
+**Format reference:** `.claude/plans/domain1-project1-genai-model-gateway.md`, `.claude/plans/domain1-project2-doc-knowledge-platform.md`  
 **Effort (study guide):** ~2 weeks. Each milestone leaves a working piece with a test.
 
 ---
