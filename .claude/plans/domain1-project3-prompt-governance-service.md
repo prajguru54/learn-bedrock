@@ -3,7 +3,7 @@
 **Status:** Draft, revision 1. Awaiting your approval of the decisions table before M1 starts. No code or AWS resources have been created.
 **Study guide source:** `docs/domain/aip-c01-domain1-study-guide.html` → "Project 3: A governed prompt registry and triage flow"
 **Build after:** Chapter 6 (Task 1.6). It reuses habits from Project 1 (config pointer, CDK, deployment) and Project 2 (Step Functions, CloudWatch metrics).
-**Format reference:** `.claude/plans/project1-genai-model-gateway.md`, `.claude/plans/project2-doc-knowledge-platform.md`
+**Format reference:** `.claude/plans/domain1-project1-genai-model-gateway.md`, `.claude/plans/domain1-project2-doc-knowledge-platform.md`
 **Effort (study guide):** about one week of evenings. Mostly workflow and discipline, not new infrastructure. Stop at any milestone if it already taught you what you needed.
 
 ---

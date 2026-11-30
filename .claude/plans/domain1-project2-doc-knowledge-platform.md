@@ -3,7 +3,7 @@
 **Status:** Draft, revision 2 — scope confirmed (text PDFs, scanned PDFs, CSV, txt/md; no audio; no unit tests). Awaiting your approval to start M1. No code or AWS resources have been created.  
 **Study guide source:** `docs/domain/aip-c01-domain1-study-guide.html` → "Project 2: A multimodal document knowledge platform"  
 **Build after:** Chapters 3, 4 and 5 (Tasks 1.3, 1.4 and 1.5)  
-**Format reference:** `.claude/plans/project1-genai-model-gateway.md`  
+**Format reference:** `.claude/plans/domain1-project1-genai-model-gateway.md`  
 **Effort (study guide):** 2–3 weeks. Milestones 1–2 give a working text-only system. Every later milestone is an increment.
 
 ---

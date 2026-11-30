@@ -2,7 +2,7 @@
 
 Multimodal document knowledge platform on AWS (Project 2 of the AIP-C01 learning repo). Files land in S3, get validated, extracted, chunked, embedded and indexed. A FastAPI service answers questions with citations and enforces department-level access.
 
-Plan: [`../.claude/plans/project2-doc-knowledge-platform.md`](../.claude/plans/project2-doc-knowledge-platform.md)
+Plan: [`../.claude/plans/domain1-project2-doc-knowledge-platform.md`](../.claude/plans/domain1-project2-doc-knowledge-platform.md)
 Design note: [`docs/design-note.md`](docs/design-note.md)
 
 Status: **M1 done** (corpus, golden set, design note, preflight). Next: M2.

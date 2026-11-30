@@ -3,7 +3,7 @@
 **Status:** Draft, revision 1. Awaiting your approval of the decisions table before M1 starts. No code or AWS resources have been created.
 **Study guide source:** `docs/domain/aip-c01-domain1-study-guide.html` → "Choosing your projects and covering every skill" → "Optional capstone: one governed knowledge assistant"
 **Build after:** Projects 1, 2 and 3 are at least through their core milestones (P1 M1–M6, P2 M1–M8, P3 M1–M7). Their plans:
-`.claude/plans/project1-genai-model-gateway.md`, `project2-doc-knowledge-platform.md`, `project3-prompt-governance-service.md`.
+`.claude/plans/domain1-project1-genai-model-gateway.md`, `domain1-project2-doc-knowledge-platform.md`, `domain1-project3-prompt-governance-service.md`.
 **Format reference:** the three plans above.
 **Effort:** my estimate is 1 to 1.5 weeks of evenings, because most code is copied and the new work is the seams between the three systems. The study guide gives no figure for the capstone.
 
